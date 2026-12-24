@@ -14,13 +14,13 @@ function Hero({ onNavigate }) {
 
         {/* Left Side - Text */}
         <div className="hero-text">
-          <h1>
+          <p className="hero-greeting">
             Hello, I&apos;m <span>Kaushallya</span>
-          </h1>
+          </p>
 
-          <h2>
+          <h1>
             I&apos;m a <span>Full Stack Developer</span>
-          </h2>
+          </h1>
 
           <p className="hero-description">
             Passionate about building practical, scalable, and user-focused
