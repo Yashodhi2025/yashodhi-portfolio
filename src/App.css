@@ -32,6 +32,7 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: hidden;
 }
 
 body {
@@ -40,6 +41,7 @@ body {
   line-height: 1.6;
   background: var(--warm-ivory);
   color: var(--charcoal);
+  overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -288,8 +290,13 @@ a {
 ========================================================= */
 
 @media (max-width: 960px) {
+  .navbar-container {
+    padding: 0 24px;
+    gap: 14px;
+  }
+
   .nav-links {
-    gap: 22px;
+    gap: 18px;
   }
 
   .nav-cta {
@@ -332,6 +339,8 @@ a {
     top: 68px;
     left: 0;
     width: 100%;
+    max-height: calc(100vh - 68px);
+    overflow-y: auto;
     padding: 20px 24px 26px;
     background: rgba(248, 247, 243, 0.97);
     backdrop-filter: blur(18px);
@@ -1067,11 +1076,7 @@ a {
 @media (max-width: 768px) {
   .hero {
     min-height: calc(100vh - 135px);
-
-    padding:
-      78px
-      20px
-      25px;
+    padding: 96px 20px 40px;
   }
 
   .hero-greeting {
@@ -1079,7 +1084,8 @@ a {
   }
 
   .hero h1 {
-    font-size: clamp(34px, 8.8vw, 46px);
+    font-size: clamp(32px, 8.6vw, 44px);
+    line-height: 1.16;
     letter-spacing: -0.02em;
   }
 
@@ -1094,6 +1100,7 @@ a {
 
   .hero-buttons {
     flex-direction: column;
+    align-items: center;
     width: 100%;
   }
 
@@ -1102,7 +1109,7 @@ a {
   }
 
   .hero-socials {
-    margin-top: 20px;
+    margin-top: 24px;
   }
 
   .hero-scroll {
@@ -1167,10 +1174,7 @@ a {
 
 @media (max-width: 480px) {
   .hero {
-    padding:
-      72px
-      18px
-      20px;
+    padding: 88px 16px 32px;
   }
 
   .hero-greeting {
@@ -1178,7 +1182,8 @@ a {
   }
 
   .hero h1 {
-    font-size: 32px;
+    font-size: clamp(28px, 8.4vw, 34px);
+    line-height: 1.18;
   }
 
   .hero h2 {
@@ -1190,22 +1195,22 @@ a {
   }
 
   .hero-socials {
-    gap: 8px;
-    font-size: 11px;
+    gap: 10px;
   }
 
   .hero-image-wrapper {
-    height: 270px;
+    height: 260px;
+    max-width: 100%;
   }
 
   .hero-image-circle {
-    width: 225px;
-    height: 225px;
+    width: 215px;
+    height: 215px;
   }
 
   .hero-image-glow {
-    width: 190px;
-    height: 190px;
+    width: 185px;
+    height: 185px;
   }
 
   .floating-code {
@@ -1712,21 +1717,21 @@ a {
 @media (max-width: 768px) {
 
   .about {
-    padding: 80px 20px;
+    padding: 96px 20px 56px;
   }
 
   .about-header {
-    margin-bottom: 30px;
+    margin-bottom: 28px;
   }
 
   .about .section-title {
-    font-size: 24px;
+    font-size: clamp(24px, 6.2vw, 29px);
   }
 
   .about-text {
-    font-size: 14px;
+    font-size: 14.5px;
 
-    line-height: 1.7;
+    line-height: 1.72;
   }
 
   .about-image {
@@ -1752,6 +1757,10 @@ a {
 
     padding: 16px;
   }
+
+  .highlight-card p {
+    font-size: 12px;
+  }
 }
 
 
@@ -1762,11 +1771,11 @@ a {
 @media (max-width: 480px) {
 
   .about {
-    padding: 70px 18px;
+    padding: 88px 16px 48px;
   }
 
   .about .section-title {
-    font-size: 29px;
+    font-size: clamp(22px, 6.5vw, 26px);
   }
 
   .about-highlights {
@@ -1944,10 +1953,18 @@ a {
 
 @media (max-width: 768px) {
 
+  .section {
+    padding: 92px 20px 56px;
+  }
+
   .page-main > .section {
-    min-height: calc(100vh - 65px);
-    padding-top: 90px;
-    padding-bottom: 45px;
+    min-height: calc(100vh - 68px);
+    padding-top: 96px;
+    padding-bottom: 52px;
+  }
+
+  .section-title {
+    margin-bottom: 32px;
   }
 
   .skills-grid {
@@ -1964,6 +1981,22 @@ a {
   .skills-intro {
     max-width: 480px;
     padding-bottom: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .section {
+    padding: 86px 16px 48px;
+  }
+
+  .skill-group {
+    min-height: auto;
+    padding: 22px 18px;
+  }
+
+  .skill-tag {
+    padding: 8px 12px;
+    font-size: 12.5px;
   }
 }
 
@@ -2260,6 +2293,13 @@ a {
    PROJECTS MOBILE
 ========================================================= */
 
+@media (max-width: 900px) {
+  .projects-list {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+}
+
 @media (max-width: 768px) {
 
   .projects-list {
@@ -2268,11 +2308,11 @@ a {
   }
 
   .page-main > .section {
-    min-height: calc(100vh - 65px);
+    min-height: calc(100vh - 68px);
   }
 
   .project-card {
-    padding: 14px;
+    padding: 16px;
   }
 
   .project-card h3 {
@@ -2280,7 +2320,17 @@ a {
   }
 
   .project-card h4 {
-    font-size: 15px;
+    min-height: auto;
+    font-size: 14px;
+  }
+
+  .project-description,
+  .project-contribution {
+    font-size: 13px;
+  }
+
+  .project-technologies {
+    min-height: auto;
   }
 
   .project-image-carousel {
@@ -2288,9 +2338,9 @@ a {
   }
 
   .carousel-arrow {
-    width: 38px;
-    height: 38px;
-    font-size: 19px;
+    width: 36px;
+    height: 36px;
+    font-size: 17px;
   }
 
   .carousel-arrow-left {
@@ -2452,15 +2502,15 @@ a {
 @media (max-width: 768px) {
 
   .page-main > .section {
-    min-height: calc(100vh - 65px);
+    min-height: calc(100vh - 68px);
   }
 
   .education-card {
     grid-template-columns: 1fr;
 
-    gap: 15px;
+    gap: 18px;
 
-    padding: 25px;
+    padding: 24px 20px;
   }
 
   .education-year {
@@ -2468,8 +2518,25 @@ a {
   }
 
   .education-logo {
-    width: 100px;
-    height: 100px;
+    width: 96px;
+    height: 96px;
+  }
+
+  .education-details {
+    text-align: center;
+  }
+
+  .education-details h3 {
+    font-size: 20px;
+  }
+
+  .education-details h4 {
+    font-size: 15px;
+  }
+
+  .education-description {
+    margin: 0 auto;
+    font-size: 14px;
   }
 }
 
@@ -2617,6 +2684,7 @@ a {
   color: var(--text-muted);
 
   font-size: 12px;
+  word-break: break-word;
 }
 
 .contact-form {
@@ -2699,29 +2767,15 @@ a {
   box-shadow: 0 8px 22px rgba(36, 35, 61, 0.25);
 }
 
-@media (max-width: 768px) {
-
-  .page-main > .section {
-    min-height: calc(100vh - 65px);
-  }
-
-  .contact-links {
-    max-width: 500px;
-    margin: 0 auto;
-  }
-
-  .contact-content {
-    grid-template-columns: 1fr;
-  }
-
+@media (max-width: 1024px) {
   .contact-layout {
     grid-template-columns: 1fr;
-    gap: 25px;
+    gap: 28px;
   }
 
   .contact-visual {
     max-width: 260px;
-    max-height: 220px;
+    max-height: 230px;
     min-height: 220px;
     margin: 0 auto;
   }
@@ -2733,6 +2787,28 @@ a {
     max-height: 220px;
     transform: none;
   }
+}
+
+@media (max-width: 768px) {
+
+  .page-main > .section {
+    min-height: calc(100vh - 68px);
+  }
+
+  .contact-header .contact-description {
+    margin-bottom: 28px;
+    font-size: 15px;
+  }
+
+  .contact-links {
+    max-width: 100%;
+    margin: 0 auto;
+  }
+
+  .contact-content {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
 
   .contact-form {
     padding: 22px 18px;
@@ -2741,6 +2817,16 @@ a {
   .contact-form-row {
     grid-template-columns: 1fr;
     gap: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-card {
+    padding: 16px;
+  }
+
+  .contact-form-button {
+    width: 100%;
   }
 }
 
