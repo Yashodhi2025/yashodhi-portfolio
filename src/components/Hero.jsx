@@ -19,12 +19,12 @@ function Hero({ onNavigate }) {
           fill="none"
         >
           <path
+            className="hero-shape-left-fill"
             d="M0,18 C75,62 118,125 96,192 C78,248 35,276 0,295 L0,210 C22,195 38,165 32,130 C27,98 14,76 0,62 Z"
-            fill="rgba(184, 169, 217, 0.55)"
           />
           <path
+            className="hero-shape-left-stroke"
             d="M0,115 C68,142 108,198 86,258 C70,302 32,324 0,334"
-            stroke="rgba(184, 169, 217, 0.65)"
             strokeWidth="2"
             fill="none"
           />
@@ -37,12 +37,12 @@ function Hero({ onNavigate }) {
           fill="none"
         >
           <path
+            className="hero-shape-fin-primary"
             d="M220,20 C175,92 105,148 18,198 C98,176 168,146 220,106 Z"
-            fill="rgba(184, 169, 217, 0.48)"
           />
           <path
+            className="hero-shape-fin-secondary"
             d="M220,62 C185,112 135,152 68,186 C132,172 184,150 220,124 Z"
-            fill="rgba(214, 166, 160, 0.35)"
           />
         </svg>
       </div>

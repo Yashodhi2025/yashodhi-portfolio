@@ -23,12 +23,12 @@ function Footer() {
         aria-hidden="true"
       >
         <path
+          className="footer-ribbon-back"
           d="M420,10 C340,30 305,82 250,118 C195,154 125,170 45,180 L420,180 Z"
-          fill="rgba(184, 169, 217, 0.16)"
         />
         <path
+          className="footer-ribbon-front"
           d="M420,62 C355,78 320,114 268,144 C225,168 175,176 125,180 L420,180 Z"
-          fill="rgba(184, 169, 217, 0.28)"
         />
       </svg>
 
