@@ -144,8 +144,8 @@ a {
   justify-self: center;
   display: flex;
   align-items: center;
-  gap: 4px;
-  padding: 6px;
+  gap: 14px;
+  padding: 4px 6px;
   border-radius: 9999px;
   background: rgba(233, 231, 242, 0.78);
   border: 1px solid rgba(36, 35, 61, 0.09);
@@ -160,10 +160,10 @@ a {
   align-items: center;
   justify-content: center;
   color: var(--text-muted);
-  font-size: 14px;
+  font-size: 13.5px;
   font-weight: 500;
   letter-spacing: 0.01em;
-  padding: 9px 20px;
+  padding: 6px 24px;
   border-radius: 9999px;
   background: transparent;
   border: 1px solid transparent;
@@ -202,12 +202,12 @@ a {
 .nav-cta {
   display: inline-flex;
   align-items: center;
-  gap: 12px;
-  padding: 5px 6px 5px 22px;
+  gap: 10px;
+  padding: 4px 5px 4px 20px;
   border-radius: 9999px;
   background: var(--deep-indigo);
   color: var(--warm-ivory);
-  font-size: 14px;
+  font-size: 13.5px;
   font-weight: 600;
   letter-spacing: 0.2px;
   white-space: nowrap;
@@ -216,9 +216,9 @@ a {
 }
 
 .nav-cta-arrow {
-  width: 34px;
-  height: 34px;
-  padding: 9px;
+  width: 28px;
+  height: 28px;
+  padding: 7px;
   border-radius: 50%;
   background: var(--warm-ivory);
   color: var(--deep-indigo);
