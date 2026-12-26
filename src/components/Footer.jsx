@@ -6,11 +6,17 @@ function Footer() {
         <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
           <path
             className="footer-wave-back"
-            d="M0,74 C220,24 480,68 820,90 C1120,108 1310,64 1440,8 L1440,120 L0,120 Z"
+            d="M0,76 C240,28 500,66 840,86 C1130,104 1320,60 1440,12 L1440,120 L0,120 Z"
           />
           <path
             className="footer-wave-front"
-            d="M0,56 C220,4 480,58 840,86 C1130,108 1320,86 1440,54 L1440,120 L0,120 Z"
+            d="M0,60 C240,12 500,60 860,84 C1140,102 1325,82 1440,52 L1440,120 L0,120 Z"
+          />
+          <path
+            className="footer-wave-rim"
+            d="M0,60 C240,12 500,60 860,84 C1140,102 1325,82 1440,52"
+            fill="none"
+            strokeWidth="1.2"
           />
         </svg>
       </div>
