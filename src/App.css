@@ -418,12 +418,44 @@ a {
   min-height: calc(100vh - 80px);
 
   /* UPDATED - page ekata fit wena widiyata */
-  padding: 88px 30px 35px;
+  padding: 88px 30px 75px;
 
   display: flex;
   align-items: center;
   justify-content: center;
   overflow: hidden;
+}
+
+.hero-bg-shapes {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.hero-shape-right {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: min(58vw, 820px);
+  height: 100%;
+}
+
+.hero-shape-left {
+  position: absolute;
+  left: 0;
+  bottom: 14%;
+  width: 105px;
+  height: auto;
+}
+
+.hero-shape-fin {
+  position: absolute;
+  right: 0;
+  bottom: 12%;
+  width: 130px;
+  height: auto;
 }
 
 .hero-content {
@@ -1096,7 +1128,18 @@ a {
 @media (max-width: 768px) {
   .hero {
     min-height: calc(100vh - 80px);
-    padding: 96px 20px 40px;
+    padding: 96px 20px 76px;
+  }
+
+  .hero-shape-right {
+    width: 100%;
+    height: 55%;
+    opacity: 0.7;
+  }
+
+  .hero-shape-left {
+    width: 140px;
+    opacity: 0.7;
   }
 
   .hero-greeting {
@@ -1255,19 +1298,56 @@ a {
 ========================================================= */
 
 .section {
+  position: relative;
   padding: 100px 30px;
+  overflow: hidden;
 }
 
 .page-main > .section {
   min-height: calc(100vh - 80px);
   padding-top: 92px;
-  padding-bottom: 56px;
+  padding-bottom: 96px;
 }
 
 .section-container {
+  position: relative;
+  z-index: 2;
   max-width: 1100px;
 
   margin: 0 auto;
+}
+
+/* Organic decorative background blobs on inner sections */
+.about::before,
+.projects::before,
+.education::before,
+.contact::before {
+  content: "";
+  position: absolute;
+  top: -70px;
+  right: -90px;
+  width: 340px;
+  height: 340px;
+  border-radius: 58% 42% 38% 62% / 48% 55% 45% 52%;
+  background: rgba(184, 169, 217, 0.22);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.about::after,
+.projects::after,
+.education::after,
+.contact::after {
+  content: "";
+  position: absolute;
+  bottom: -40px;
+  left: -110px;
+  width: 310px;
+  height: 290px;
+  border-radius: 44% 56% 62% 38% / 56% 42% 58% 44%;
+  background: rgba(214, 166, 160, 0.18);
+  pointer-events: none;
+  z-index: 0;
 }
 
 .section-label {
@@ -2851,54 +2931,80 @@ a {
 
 
 /* =========================================================
-   FOOTER
+   FOOTER — SCULPTURAL WAVE STYLE
 ========================================================= */
 
 .footer {
+  position: relative;
+  margin-top: 0;
+  z-index: 10;
   background: var(--deep-indigo);
+  border-top: none;
+  overflow: visible;
+}
 
-  border-top:
-    1px solid
-    rgba(184, 169, 217, 0.22);
+.footer-wave {
+  position: absolute;
+  top: -78px;
+  left: 0;
+  width: 100%;
+  height: 80px;
+  overflow: hidden;
+  line-height: 0;
+  pointer-events: none;
+}
+
+.footer-wave svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.footer-wave-back {
+  fill: rgba(184, 169, 217, 0.42);
+}
+
+.footer-wave-front {
+  fill: var(--deep-indigo);
+}
+
+.footer-corner-ribbon {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 260px;
+  height: auto;
+  pointer-events: none;
+  z-index: 0;
 }
 
 .footer-container {
+  position: relative;
+  z-index: 2;
   max-width: 1100px;
-
-  min-height: 80px;
-
+  min-height: 84px;
   margin: 0 auto;
-
   padding: 20px 30px;
-
   display: flex;
-
   align-items: center;
-
   justify-content: space-between;
-
   gap: 20px;
 }
 
 .footer-container p {
   color: rgba(248, 247, 243, 0.72);
-
   font-size: 12px;
 }
 
 .footer-links {
   display: flex;
-
   gap: 20px;
 }
 
 .footer-links a {
   color: var(--muted-lilac);
-
   font-size: 13px;
-
-  transition:
-    color 0.3s ease;
+  transition: color 0.3s ease;
 }
 
 .footer-links a:hover {
@@ -2906,12 +3012,18 @@ a {
 }
 
 @media (max-width: 600px) {
+  .footer-wave {
+    top: -44px;
+    height: 46px;
+  }
 
   .footer-container {
     flex-direction: column;
-
     justify-content: center;
-
     text-align: center;
+  }
+
+  .footer-corner-ribbon {
+    width: 170px;
   }
 }
