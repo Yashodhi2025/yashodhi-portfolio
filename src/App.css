@@ -415,7 +415,7 @@ a {
 
 .hero {
   position: relative;
-  min-height: calc(100vh - 100px);
+  min-height: calc(100vh - 80px);
 
   /* UPDATED - page ekata fit wena widiyata */
   padding: 88px 30px 35px;
@@ -1095,7 +1095,7 @@ a {
 
 @media (max-width: 768px) {
   .hero {
-    min-height: calc(100vh - 135px);
+    min-height: calc(100vh - 80px);
     padding: 96px 20px 40px;
   }
 
